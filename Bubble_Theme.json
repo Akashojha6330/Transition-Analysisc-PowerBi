@@ -1,0 +1,48 @@
+{
+    "name": "Soft Bubble UI Theme",
+    "dataColors": [
+        "#00C4FF", 
+        "#33DDB3", 
+        "#FF7C9C", 
+        "#B28DFF", 
+        "#FFB44F", 
+        "#00E676", 
+        "#FF5252", 
+        "#448AFF"
+    ],
+    "background": "#F4F7FB",
+    "foreground": "#2A313C",
+    "tableAccent": "#00C4FF",
+    "visualStyles": {
+        "*": {
+            "*": {
+                "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 20 }],
+                "border": [{ "show": true, "radius": 40, "color": { "solid": { "color": "#E2E8F0" } } }],
+                "dropShadow": [{
+                    "show": true,
+                    "color": { "solid": { "color": "#829AB1" } },
+                    "position": "Outer",
+                    "preset": "Bottom",
+                    "shadowBlur": 20,
+                    "shadowColor": { "solid": { "color": "#829AB1" } },
+                    "shadowSpread": -5,
+                    "transparency": 85
+                }],
+                "visualHeader": [{ "foreground": { "solid": { "color": "#627D98" } } }]
+            }
+        },
+        "page": {
+            "*": {
+                "background": [{ "color": { "solid": { "color": "#F4F7FB" } }, "transparency": 0 }],
+                "outspace": [{ "color": { "solid": { "color": "#F4F7FB" } }, "transparency": 0 }]
+            }
+        },
+        "scatterChart": {
+            "*": {
+                "bubbles": [{
+                     "bubbleSize": 25
+                }]
+            }
+        }
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "name": "Cyber Security Dark Theme",
+    "dataColors": [
+        "#00E676", 
+        "#FF3D00", 
+        "#2979FF", 
+        "#FFC400", 
+        "#D500F9", 
+        "#00E5FF", 
+        "#76FF03", 
+        "#F50057"
+    ],
+    "background": "#0B1021",
+    "foreground": "#FFFFFF",
+    "tableAccent": "#2979FF",
+    "visualStyles": {
+        "*": {
+            "*": {
+                "background": [{ "show": true, "color": { "solid": { "color": "#151C2F" } }, "transparency": 15 }],
+                "border": [{ "show": true, "color": { "solid": { "color": "#28324D" } }, "radius": 10 }],
+                "visualHeader": [{ "foreground": { "solid": { "color": "#A0ABC0" } } }]
+            }
+        },
+        "page": {
+            "*": {
+                "background": [{ "color": { "solid": { "color": "#0B1021" } }, "transparency": 0 }],
+                "outspace": [{ "color": { "solid": { "color": "#0B1021" } }, "transparency": 0 }]
+            }
+        },
+        "textRun": {
+            "*": {
+                "fontColor": [{ "color": { "solid": { "color": "#FFFFFF" } } }]
+            }
+        }
+    }
+}
